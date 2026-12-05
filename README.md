@@ -30,7 +30,9 @@ The Quantization page runs the local CPU `llama.cpp` converter and quantizer. On
 - Optional local CPU, memory, and ROCm agent probe using system files and `rocminfo`.
 - No hosted inference dependency; network calls happen only for explicit Hugging Face model search/downloads or connection to the configured local Ollama endpoint. Dataset preparation, training, and quantization operate on local files.
 
-The gfx900 LoRA path has completed both a worker-level and GUI-launched one-example smoke run on the Radeon PRO WX 9100 using ROCm/HIP 7.2, Transformers 5.24.1, PEFT 0.22.0, and TRL 1.19.0. GGUF quantization and Hugging Face-to-Q4_K_M conversion have also completed on a local 0.6B checkpoint. These are reference canaries, not broad compatibility claims for other driver, kernel, Python, model, or ROCm combinations.
+## Testing
+
+gfx900 - LoRA path has completed both a worker-level and GUI-launched one-example smoke run on the Radeon PRO WX 9100 using ROCm/HIP 7.2, Transformers 5.24.1, PEFT 0.22.0, and TRL 1.19.0. GGUF quantization and Hugging Face-to-Q4_K_M conversion have also completed on a local 0.6B checkpoint. These are reference canaries, not broad compatibility claims for other driver, kernel, Python, model, or ROCm combinations.
 
 ## Checks
 
